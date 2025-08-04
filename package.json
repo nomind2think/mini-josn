@@ -5,6 +5,10 @@
   "version": "0.0.1",
   "publisher": "nomind",
   "icon": "images/icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nomind2think/mini-josn.git"
+  },
   "engines": {
     "vscode": "^1.101.1"
   },
